@@ -1,6 +1,6 @@
 ### Hi, I'm Martin 👋
 
-Developer at Eye-share, working on **eye-share Workflow**, a platform for automating procurement and invoice handling (P2P/AP). Mostly backend in C#/.NET and MongoDB, with some frontend in TypeScript and Lit.
+Software Engineer at Eye-share, working on **eye-share Workflow**, a platform for automating procurement and invoice handling (P2P/AP). Mostly backend in C#/.NET and MongoDB, with some frontend in TypeScript and Lit.
 
 Before moving into product development I worked as a solution developer at Eye-share, customizing the product for customers and improving integrations with ERP and procurement systems.
 
